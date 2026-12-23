@@ -4,6 +4,8 @@
 
 > **⭐ Claude 4.5 中文站点导航 | 精选优质镜像 | 免费试用 | 稳定快速**
 
+> 🔑 **需要 API 调用？** [TryAllAPI](https://tryallapi.com)：一个 Key 调用 Claude Opus 5.6 / GPT-6.3 Astra / Gemini 等 278 个模型（OpenAI 兼容，`https://tryallapi.com/v1`）· [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)
+
 [![Claude 中文站](https://img.shields.io/badge/Claude-中文站-blue)](https://github.com/xianyu110/claude-cn-sites)
 [![国内可用](https://img.shields.io/badge/国内-可用-green)]()
 [![持续更新](https://img.shields.io/badge/更新-2025.09.30-orange)]()
